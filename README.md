@@ -2,7 +2,7 @@
 
 Model machine learning yang memprediksi pelanggan telekomunikasi yang berisiko **berhenti berlangganan (churn)**, lengkap dengan penjelasan *mengapa* seorang pelanggan dinilai berisiko dan demo interaktif.
 
-> **Demo live:** ...
+> **Demo live:** https://chrisimana-customer-churn-prediction.streamlit.app/
 
 ---
 
@@ -69,7 +69,7 @@ Aplikasi Streamlit menerima profil pelanggan, lalu menampilkan skor risiko, kepu
 
 ```
 .
-├── Customer_Churn_Prediction.ipynb   # analisis lengkap: EDA → model → SHAP → rekomendasi
+├── Customer_Churn_Prediction.ipynb   # analisis lengkap: EDA -> model -> SHAP -> rekomendasi
 ├── app.py                            # aplikasi demo Streamlit
 ├── features.py                       # feature engineering (dipakai notebook dan aplikasi)
 ├── requirements.txt                  # dependensi aplikasi (versi disematkan)
