@@ -8,7 +8,7 @@ import xgboost as xgb
 
 from features import INTERNET_DEPENDENT, add_features, instance_labels
 
-st.set_page_config(page_title='Customer Churn Predictor', page_icon='📉', layout='wide')
+st.set_page_config(page_title='Customer Churn Predictor', layout='wide')
 
 # artefak
 @st.cache_resource
@@ -66,7 +66,7 @@ with st.sidebar:
                'bukan probabilitas churn yang terkalibrasi.')
 
 # header
-st.title('📉 Customer Churn Predictor')
+st.title('Customer Churn Predictor')
 st.write('Isi profil pelanggan telekomunikasi, lalu lihat **skor risiko churn** beserta faktor-faktor yang '
          'mendorongnya. Coba salah satu contoh di bawah untuk melihat hasilnya dengan cepat.')
 
