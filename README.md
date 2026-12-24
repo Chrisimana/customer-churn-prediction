@@ -90,3 +90,7 @@ Aplikasi Streamlit menerima profil pelanggan, lalu menampilkan skor risiko, kepu
 ## Kredit
 
 Dataset: IBM, *Telco Customer Churn* (dataset sampel). Library: scikit-learn, XGBoost, LightGBM, imbalanced-learn, Optuna, SHAP, Streamlit.
+
+## Lisensi
+
+Kode pada repositori ini berlisensi [MIT](LICENSE.md). Model dilatih sendiri dalam proyek ini, tetapi pemakaiannya tetap mengikuti ketentuan sumber data yang digunakan.
